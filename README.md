@@ -1,7 +1,8 @@
-## Hi, I'm Lautaro 👋
+# Hi, I'm Lautaro 👋
 
 **Data & Analytics @ Banco Ciudad (Argentina)** — *since Nov 2024*  
-**Systems Engineering student @ UTN Argentina** — **56%** completed · GPA **8.25**
+**Systems Engineering student @ UTN Argentina** — **72%** completed · Average Grade: **8.35**  
+**31 subjects passed** · 25 completed through direct promotion
 
 I like building real-world solutions combining **backend development, data & analytics, automation**, and lately **Generative AI** (LLM apps).
 
@@ -29,13 +30,14 @@ I like building real-world solutions combining **backend development, data & ana
 - 🧊 **Heladeras Comunitarias Assistant (Spring AI)**  
   ChatGPT-like assistant using **RAG + Tool Calling** (Spring AI) and **JSON persistence** (no DB).  
   🔗 https://github.com/LautaroRomero21/Course-Spring-IA
-  
+
 ---
 
 ## 🧩 Skills & Tools
 
 ### Data & Analytics
 - **Power BI** (DAX / Power Query), **SQL**, data modeling, reporting
+- Mathematical optimization, decision models, statistical analysis
 
 ### Automation & Low-Code
 - **Power Automate**, **Power Apps** (Microsoft Power Platform)
@@ -47,8 +49,10 @@ I like building real-world solutions combining **backend development, data & ana
 ### Chatbots
 - Development experience on a **WhatsApp bot** (integrations / automation / outbound flows)
 
-### Testing
+### Testing & Software Quality
 - JUnit, Mockito, AssertJ, Jest, Cypress
+- Software Testing, Quality Assurance (QA), Verification & Validation
+- Requirements Engineering and Software Quality Metrics
 
 ### Databases
 - SQL Server, MySQL, MongoDB
@@ -56,9 +60,19 @@ I like building real-world solutions combining **backend development, data & ana
 ### Cloud (Foundations)
 - AWS (IAM, VPC, S3, Lambda, EC2/ECS, CloudWatch, Glue, Redshift)
 
+### Systems Engineering Foundations
+- **Computer Networks:** TCP/IP, OSI Model, Network Protocols, IP Addressing and Subnetting
+- **Operating Systems:** Processes, Threads, Concurrency, Synchronization, Memory Management and File Systems
+- **Operations Research:** Mathematical Optimization, Linear Programming, Decision Models and Optimization Algorithms
+- **Numerical Analysis:** Numerical Methods, Approximation Techniques and Error Analysis
+- **Simulation:** Stochastic Modeling, Discrete-Event Simulation, Model Verification and Validation, Statistical Analysis and Experimentation
+- **Software Engineering & Quality:** Requirements Engineering, Software Quality Assurance, Verification and Validation, Quality Metrics and Testing Strategies
+- **Information Systems Management:** Business Process Management, IT Strategy and Business Alignment, Information Systems Planning
+
 ---
 
 ## 🤖 Now focusing on Generative AI
+
 - Building **LLM apps** (RAG, tool-calling, structured outputs)
 - Learning the ecosystem to go deeper (evaluation, orchestration, deployment)
 
@@ -77,7 +91,7 @@ I like building real-world solutions combining **backend development, data & ana
 
 ## 🎓 My Career
 
-![CARRERA](https://github.com/user-attachments/assets/f068b08a-4809-4f9c-be3f-a1de977e5ed9)
+![CARRERA](https://github.com/user-attachments/assets/54f99d04-8770-4629-96e4-13fc4521624c)
 
 ---
 
@@ -197,29 +211,29 @@ I like building real-world solutions combining **backend development, data & ana
 ### 🏦 Banco Ciudad (Internal Training)
 
 #### Agile & Product Delivery
-- Introducción a Agilidad  
-- Scrum y Kanban  
-- Proyectos Ágiles con Scrum  
-- Células Ágiles  
-- Estimaciones Ágiles  
-- Planificación de Proyectos  
-- Design Thinking (metodología para soluciones creativas en contextos de innovación)  
-- Learning Agility  
-- Learning Agility — 5 Dimensiones  
+- Introducción a Agilidad
+- Scrum y Kanban
+- Proyectos Ágiles con Scrum
+- Células Ágiles
+- Estimaciones Ágiles
+- Planificación de Proyectos
+- Design Thinking (metodología para soluciones creativas en contextos de innovación)
+- Learning Agility
+- Learning Agility — 5 Dimensiones
 
 #### Data & Analytics
-- Data Mindset  
-- Pensar en Datos: Mindset Data-Driven  
-- Base de Datos y SQL  
-- Business Analytics  
-- Power BI  
-- Excel Avanzado  
-- Excel Experto  
+- Data Mindset
+- Pensar en Datos: Mindset Data-Driven
+- Base de Datos y SQL
+- Business Analytics
+- Power BI
+- Excel Avanzado
+- Excel Experto
 
 #### Security / DevSecOps
-- Ciberseguridad 2024 — Desarrollo Seguro — DevSecOps  
+- Ciberseguridad 2024 — Desarrollo Seguro — DevSecOps
 
 ### 🎓 UTN (Argentina)
-- **Diplomatura en Programación Python** (UTN)  
-- **Curso de Spring AI** (UTN)  
-
+- **Diplomatura en Programación Python** (UTN)
+- **Certificado de Desarrollador Avanzado de Software** (UTN)
+- **Curso de Spring AI** (UTN)
